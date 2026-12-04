@@ -141,8 +141,8 @@
             <img src="logo.png" alt="Apropos Security" class="h-8 w-8 rounded-full">
             <span class="font-headline font-bold text-xl tracking-tighter text-primary uppercase">Apropos Security</span>
         </a>
-        <div class="hidden md:flex items-center space-x-10 font-headline italic text-lg tracking-tight">
-            <a class="text-secondary border-b border-secondary/30" href="index.html">Writing</a>
+        <div class="hidden md:flex items-center space-x-10 font-headline text-lg tracking-tight">
+            <a class="text-secondary border-b border-secondary/30" href="index.html">Blogs</a>
             <a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="publications.html">Publications</a>
             <a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="tools.html">Tools</a>
             <a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="speaking.html">Speaking</a>
@@ -155,8 +155,8 @@
             <span class="block w-6 h-0.5 bg-primary transition-all duration-300" id="bar3"></span>
         </button>
     </div>
-    <div id="mobile-menu" class="hidden md:hidden bg-surface/95 backdrop-blur-xl border-t border-outline-variant/20 px-8 py-6 space-y-4 font-headline italic text-lg tracking-tight">
-        <a class="block text-secondary" href="index.html" onclick="closeMobileMenu()">Writing</a>
+    <div id="mobile-menu" class="hidden md:hidden bg-surface/95 backdrop-blur-xl border-t border-outline-variant/20 px-8 py-6 space-y-4 font-headline text-lg tracking-tight">
+        <a class="block text-secondary" href="index.html" onclick="closeMobileMenu()">Blogs</a>
         <a class="block text-on-surface-variant" href="publications.html" onclick="closeMobileMenu()">Publications</a>
         <a class="block text-on-surface-variant" href="tools.html" onclick="closeMobileMenu()">Tools</a>
         <a class="block text-on-surface-variant" href="speaking.html" onclick="closeMobileMenu()">Speaking</a>
@@ -195,7 +195,7 @@
         <div class="md:col-span-8">
             <span class="font-label text-xs uppercase tracking-[0.3em] text-secondary mb-8 block">Data &middot; AI &middot; Security &middot; Risk</span>
             <h1 class="text-5xl md:text-7xl font-headline font-light tracking-tight leading-[1.1] text-white">
-                Making security <span class="italic font-normal">measurable</span>, AI <span class="italic font-normal">trustworthy</span>, and risk <span class="italic font-normal">defensible</span>.
+                Making security measurable, AI trustworthy, and risk defensible.
             </h1>
             <p class="mt-10 text-xl text-white/75 font-body font-light max-w-2xl leading-relaxed">
                 I work at the intersection of data science, AI, and cybersecurity, applying statistical modeling,
@@ -219,20 +219,28 @@
 </section>
 
 <!-- Writing (Medium articles) -->
-<section class="py-24 bg-surface-low" id="writing">
+<section class="py-24 bg-surface-low" id="blogs">
     <div class="max-w-screen-2xl mx-auto px-8">
         <div class="flex flex-col md:flex-row justify-between items-baseline mb-20 border-b border-outline-variant/10 pb-6">
-            <h2 class="text-4xl md:text-5xl font-headline italic text-primary">Writing</h2>
+            <h2 class="text-4xl md:text-5xl font-headline font-light text-primary">Blogs</h2>
             <a href="https://medium.com/apropos-security" class="font-label text-xs uppercase tracking-widest text-secondary mt-4 md:mt-0 hover:text-primary transition-colors">
                 View all on Medium &rarr;
             </a>
         </div>
 
         <div class="space-y-0">
+            <a href="https://medium.com/apropos-security/when-cyber-risk-models-have-a-poisson-problem-probably-dd14f324b2e5" class="group border-b border-outline-variant/20 py-10 grid grid-cols-1 md:grid-cols-12 gap-6 items-center hover:bg-surface-high/50 transition-colors px-4 -mx-4 no-underline text-inherit">
+                <div class="md:col-span-2 font-label text-xs text-secondary tracking-widest">Quantitative Foundations</div>
+                <div class="md:col-span-8">
+                    <h3 class="text-xl md:text-2xl font-headline transition-all duration-300">When Cyber Risk Models Have a Poisson Problem, Probably</h3>
+                    <p class="font-body text-on-surface-variant mt-2 text-sm">Incident counts are burstier than Poisson allows. Testing the assumption on public ransomware and KEV data, and a one-parameter fix.</p>
+                </div>
+            </a>
+
             <a href="https://medium.com/apropos-security/what-question-are-we-actually-answering-2b66a5bcf330" class="group border-b border-outline-variant/20 py-10 grid grid-cols-1 md:grid-cols-12 gap-6 items-center hover:bg-surface-high/50 transition-colors px-4 -mx-4 no-underline text-inherit">
                 <div class="md:col-span-2 font-label text-xs text-secondary tracking-widest">Measurement</div>
                 <div class="md:col-span-8">
-                    <h3 class="text-xl md:text-2xl font-headline group-hover:italic transition-all duration-300">What Question Are We Actually Answering?</h3>
+                    <h3 class="text-xl md:text-2xl font-headline transition-all duration-300">What Question Are We Actually Answering?</h3>
                     <p class="font-body text-on-surface-variant mt-2 text-sm">Before trusting any output &mdash; from a model, a tool, or a team &mdash; ask what question the evidence actually answers, and whether that question is the one you need answered.</p>
                 </div>
             </a>
@@ -240,7 +248,7 @@
             <a href="https://medium.com/apropos-security/between-black-swans-and-bell-curves-b2d2952ab298" class="group border-b border-outline-variant/20 py-10 grid grid-cols-1 md:grid-cols-12 gap-6 items-center hover:bg-surface-high/50 transition-colors px-4 -mx-4 no-underline text-inherit">
                 <div class="md:col-span-2 font-label text-xs text-secondary tracking-widest">Risk Epistemology</div>
                 <div class="md:col-span-8">
-                    <h3 class="text-xl md:text-2xl font-headline group-hover:italic transition-all duration-300">Between Black Swans and Bell Curves</h3>
+                    <h3 class="text-xl md:text-2xl font-headline transition-all duration-300">Between Black Swans and Bell Curves</h3>
                     <p class="font-body text-on-surface-variant mt-2 text-sm">Why the CRQ community needs a better map of what models can and cannot do. Taleb's taxonomy, gray swans, and honest uncertainty.</p>
                 </div>
             </a>
@@ -248,7 +256,7 @@
             <a href="https://medium.com/apropos-security/decision-science-in-security-what-it-is-why-it-matters-and-what-role-it-plays-in-an-ai-powered-7912a4375f1d" class="group border-b border-outline-variant/20 py-10 grid grid-cols-1 md:grid-cols-12 gap-6 items-center hover:bg-surface-high/50 transition-colors px-4 -mx-4 no-underline text-inherit">
                 <div class="md:col-span-2 font-label text-xs text-secondary tracking-widest">AI + Decision Science</div>
                 <div class="md:col-span-8">
-                    <h3 class="text-xl md:text-2xl font-headline group-hover:italic transition-all duration-300">Decision Science AI Agents</h3>
+                    <h3 class="text-xl md:text-2xl font-headline transition-all duration-300">Decision Science AI Agents</h3>
                     <p class="font-body text-on-surface-variant mt-2 text-sm">What happens when you hand risk decisions to LLMs &mdash; and what validation looks like when the stakes are real.</p>
                 </div>
             </a>
@@ -256,7 +264,7 @@
             <a href="https://medium.com/thedeephub/in-cybersecurity-risk-you-dont-need-more-data-you-need-bayesian-thinking-part-1-e80f95426b8d" class="group border-b border-outline-variant/20 py-10 grid grid-cols-1 md:grid-cols-12 gap-6 items-center hover:bg-surface-high/50 transition-colors px-4 -mx-4 no-underline text-inherit">
                 <div class="md:col-span-2 font-label text-xs text-secondary tracking-widest">Bayesian Methods</div>
                 <div class="md:col-span-8">
-                    <h3 class="text-xl md:text-2xl font-headline group-hover:italic transition-all duration-300">In Cybersecurity Risk, You Don't Need More Data &mdash; You Need Bayesian Thinking</h3>
+                    <h3 class="text-xl md:text-2xl font-headline transition-all duration-300">In Cybersecurity Risk, You Don't Need More Data &mdash; You Need Bayesian Thinking</h3>
                     <p class="font-body text-on-surface-variant mt-2 text-sm">Encoding expert beliefs, updating with evidence, and why prior distributions are not guessing.</p>
                 </div>
             </a>
@@ -264,16 +272,8 @@
             <a href="https://medium.com/thedeephub/security-through-the-lens-of-statistical-distributions-when-normal-isnt-normal-3043c5e4ed11" class="group border-b border-outline-variant/20 py-10 grid grid-cols-1 md:grid-cols-12 gap-6 items-center hover:bg-surface-high/50 transition-colors px-4 -mx-4 no-underline text-inherit">
                 <div class="md:col-span-2 font-label text-xs text-secondary tracking-widest">Quantitative Foundations</div>
                 <div class="md:col-span-8">
-                    <h3 class="text-xl md:text-2xl font-headline group-hover:italic transition-all duration-300">Security Through the Lens of Statistical Distributions</h3>
+                    <h3 class="text-xl md:text-2xl font-headline transition-all duration-300">Security Through the Lens of Statistical Distributions</h3>
                     <p class="font-body text-on-surface-variant mt-2 text-sm">Normal, Poisson, Beta &mdash; the distributions that actually matter for security decisions, and why averages lie.</p>
-                </div>
-            </a>
-
-            <a href="https://medium.com/thedeephub/power-analysis-in-cybersecurity-risk-quantification-is-that-risk-reduction-real-7a21c85e4a76" class="group border-b border-outline-variant/20 py-10 grid grid-cols-1 md:grid-cols-12 gap-6 items-center hover:bg-surface-high/50 transition-colors px-4 -mx-4 no-underline text-inherit">
-                <div class="md:col-span-2 font-label text-xs text-secondary tracking-widest">Measurement</div>
-                <div class="md:col-span-8">
-                    <h3 class="text-xl md:text-2xl font-headline group-hover:italic transition-all duration-300">Power Analysis in Cybersecurity Risk Quantification</h3>
-                    <p class="font-body text-on-surface-variant mt-2 text-sm">How much data do you actually need? When to trust your sample and when to keep collecting.</p>
                 </div>
             </a>
 
